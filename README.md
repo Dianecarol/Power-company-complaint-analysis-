@@ -1,5 +1,5 @@
  Power Watch - Dianecarol | Pearl
-
+ 
 File: power_supply_records (3).csv 308 rows
 Clean: 8 duplicates removed -> 300 unique
 Districts: Northgate 69, Riverside 64, Hilltop 60, Marketplace 54, Lakeside 53
